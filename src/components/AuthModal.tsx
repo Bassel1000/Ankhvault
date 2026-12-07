@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Lock, User, Mail, ShieldAlert } from 'lucide-react';
+import { Lock, User, Mail, ShieldAlert, ShieldCheck } from 'lucide-react';
 import ankhvaultLogo from '../assets/ankhvault-logo.png';
 
 interface AuthModalProps {
@@ -63,95 +63,178 @@ export const AuthModal: React.FC<AuthModalProps> = ({
   };
 
   return (
-    <div style={{ position: 'fixed', inset: 0, backgroundColor: 'rgba(5, 7, 10, 0.92)', backdropFilter: 'blur(16px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 200 }}>
-      <div className="glass-panel animate-fade-in" style={{ width: '420px', padding: '36px', border: '1px solid var(--accent-gold)' }}>
+    <div className="modal-backdrop">
+      <div
+        className="glass-panel animate-fade-in"
+        style={{
+          width: '100%',
+          maxWidth: '440px',
+          padding: '38px 36px 32px 36px',
+          border: '1px solid var(--border-active)',
+          boxShadow:
+            'inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 24px 64px rgba(0, 0, 0, 0.72), 0 0 48px rgba(226, 185, 84, 0.12)',
+        }}
+      >
         {/* Brand Emblem */}
-        <div style={{ textAlign: 'center', marginBottom: '24px' }}>
-          <img 
-            src={ankhvaultLogo} 
-            alt="Ankhvault Logo" 
-            style={{ width: '64px', height: '64px', margin: '0 auto 12px auto', filter: 'drop-shadow(0 0 12px rgba(212, 175, 55, 0.5))', objectFit: 'contain' }} 
-          />
-          <h2 style={{ fontFamily: 'var(--font-cinzel)', color: 'var(--accent-gold)', fontSize: '1.6rem', fontWeight: 700 }}>
-            {isRegisterMode ? 'CREATE VAULT ACCOUNT' : 'ANKHVAULT ACCESS'}
+        <div style={{ textAlign: 'center', marginBottom: '26px' }}>
+          <div
+            style={{
+              width: '72px',
+              height: '72px',
+              borderRadius: '20px',
+              background: 'radial-gradient(circle at 30% 25%, rgba(226, 185, 84, 0.25), rgba(10, 14, 24, 0.92))',
+              border: '1px solid var(--border-active)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              margin: '0 auto 16px auto',
+              boxShadow: '0 0 28px rgba(226, 185, 84, 0.25)',
+            }}
+          >
+            <img
+              src={ankhvaultLogo}
+              alt="Ankhvault Logo"
+              style={{ width: '48px', height: '48px', objectFit: 'contain' }}
+            />
+          </div>
+
+          <h2
+            style={{
+              fontFamily: 'var(--font-cinzel)',
+              color: 'var(--accent-gold)',
+              fontSize: '1.55rem',
+              fontWeight: 700,
+              letterSpacing: '0.06em',
+            }}
+          >
+            {isRegisterMode ? 'CREATE VAULT KEY' : 'ANKHVAULT ACCESS'}
           </h2>
-          <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem', marginTop: '4px' }}>
-            Enterprise Encrypted Vault Gateway by Duat Studio
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.82rem', marginTop: '5px' }}>
+            Post-Quantum Encrypted Gaming Gateway &bull; Duat Studio
           </p>
         </div>
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
           <div>
-            <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.8rem', fontWeight: 600, marginBottom: '6px' }}>
+            <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.78rem', fontWeight: 600, marginBottom: '6px' }}>
               Username
             </label>
             <div style={{ position: 'relative' }}>
-              <User size={16} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
+              <User size={15} style={{ position: 'absolute', left: '13px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
               <input
                 type="text"
+                className="input-vault"
                 placeholder="Enter username"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
-                style={{ width: '100%', padding: '10px 12px 10px 36px', backgroundColor: 'rgba(11, 14, 20, 0.8)', border: '1px solid var(--border-stroke)', borderRadius: '8px', color: 'var(--text-primary)', outline: 'none' }}
+                style={{ paddingLeft: '38px' }}
               />
             </div>
           </div>
 
           {isRegisterMode && (
             <div>
-              <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.8rem', fontWeight: 600, marginBottom: '6px' }}>
+              <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.78rem', fontWeight: 600, marginBottom: '6px' }}>
                 Email Address
               </label>
               <div style={{ position: 'relative' }}>
-                <Mail size={16} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
+                <Mail size={15} style={{ position: 'absolute', left: '13px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
                 <input
                   type="email"
+                  className="input-vault"
                   placeholder="Enter email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  style={{ width: '100%', padding: '10px 12px 10px 36px', backgroundColor: 'rgba(11, 14, 20, 0.8)', border: '1px solid var(--border-stroke)', borderRadius: '8px', color: 'var(--text-primary)', outline: 'none' }}
+                  style={{ paddingLeft: '38px' }}
                 />
               </div>
             </div>
           )}
 
           <div>
-            <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.8rem', fontWeight: 600, marginBottom: '6px' }}>
+            <label style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.78rem', fontWeight: 600, marginBottom: '6px' }}>
               Password
             </label>
             <div style={{ position: 'relative' }}>
-              <Lock size={16} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
+              <Lock size={15} style={{ position: 'absolute', left: '13px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
               <input
                 type="password"
+                className="input-vault"
                 placeholder="Enter password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                style={{ width: '100%', padding: '10px 12px 10px 36px', backgroundColor: 'rgba(11, 14, 20, 0.8)', border: '1px solid var(--border-stroke)', borderRadius: '8px', color: 'var(--text-primary)', outline: 'none' }}
+                style={{ paddingLeft: '38px' }}
               />
             </div>
           </div>
 
           {errorMsg && (
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#ef4444', fontSize: '0.82rem' }}>
-              <ShieldAlert size={16} />
-              {errorMsg}
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                padding: '10px 12px',
+                borderRadius: '10px',
+                background: 'var(--accent-danger-soft)',
+                border: '1px solid rgba(239, 68, 68, 0.35)',
+                color: '#fca5a5',
+                fontSize: '0.82rem',
+              }}
+            >
+              <ShieldAlert size={16} style={{ flexShrink: 0 }} />
+              <span>{errorMsg}</span>
             </div>
           )}
 
-          <button className="btn-gold" type="submit" disabled={loading} style={{ width: '100%', justifyContent: 'center', padding: '12px', marginTop: '8px', fontSize: '0.95rem' }}>
-            {loading ? 'Processing...' : isRegisterMode ? 'Register Account' : 'Authenticate & Unlock'}
+          <button
+            className="btn-gold"
+            type="submit"
+            disabled={loading}
+            style={{ width: '100%', padding: '12px', marginTop: '6px', fontSize: '0.94rem' }}
+          >
+            {loading ? 'Verifying Vault...' : isRegisterMode ? 'Forge Vault Account' : 'Unlock Ankhvault'}
           </button>
         </form>
 
-        <div style={{ textAlign: 'center', marginTop: '20px', fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-          {isRegisterMode ? 'Already have an account?' : "Don't have a vault account?"}{' '}
+        <div style={{ textAlign: 'center', marginTop: '18px', fontSize: '0.82rem', color: 'var(--text-muted)' }}>
+          {isRegisterMode ? 'Already have a vault account?' : "Don't have a vault account?"}{' '}
           <button
             type="button"
-            onClick={() => { setIsRegisterMode(!isRegisterMode); setErrorMsg(''); }}
-            style={{ background: 'none', border: 'none', color: 'var(--accent-gold)', fontWeight: 700, cursor: 'pointer', textDecoration: 'underline' }}
+            onClick={() => {
+              setIsRegisterMode(!isRegisterMode);
+              setErrorMsg('');
+            }}
+            style={{
+              background: 'none',
+              border: 'none',
+              color: 'var(--accent-gold)',
+              fontWeight: 700,
+              cursor: 'pointer',
+              textDecoration: 'underline',
+            }}
           >
             {isRegisterMode ? 'Sign In' : 'Register Now'}
           </button>
+        </div>
+
+        {/* Post-Quantum Security Footer Badge */}
+        <div
+          style={{
+            marginTop: '22px',
+            paddingTop: '16px',
+            borderTop: '1px solid var(--border-subtle)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: '8px',
+            fontSize: '0.72rem',
+            fontFamily: 'var(--font-mono)',
+            color: '#7ee8d6',
+          }}
+        >
+          <ShieldCheck size={14} color="var(--accent-emerald)" />
+          <span>NIST FIPS 203 ML-KEM-768 &middot; FIPS 204 ML-DSA-65</span>
         </div>
       </div>
     </div>

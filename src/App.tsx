@@ -11,6 +11,11 @@ import { X402CheckoutModal } from './components/X402CheckoutModal';
 import { AuthModal } from './components/AuthModal';
 import { AccountModal } from './components/AccountModal';
 import { UpdateModal } from './components/UpdateModal';
+import {
+  VaultSecurityModal,
+  SecurityTelemetry,
+  DEFAULT_PQC_TELEMETRY,
+} from './components/VaultSecurityModal';
 import './styles/glassmorphism.css';
 
 import {
@@ -37,6 +42,8 @@ export const App: React.FC = () => {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [isAccountModalOpen, setIsAccountModalOpen] = useState(false);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(false);
+  const [isSecurityModalOpen, setIsSecurityModalOpen] = useState(false);
+  const [securityTelemetry, setSecurityTelemetry] = useState<SecurityTelemetry>(DEFAULT_PQC_TELEMETRY);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -46,6 +53,16 @@ export const App: React.FC = () => {
 
   // Helper to check if Tauri runtime is present
   const isTauriAvailable = () => typeof window !== 'undefined' && '__TAURI_INTERNALS__' in window;
+
+  // Fetch live Post-Quantum Vault telemetry on startup
+  useEffect(() => {
+    if (!isTauriAvailable()) return;
+    invoke<SecurityTelemetry>('get_security_telemetry')
+      .then((telemetry) => {
+        if (telemetry) setSecurityTelemetry(telemetry);
+      })
+      .catch(console.error);
+  }, [currentUser]);
 
   // Load catalog & user state on login
   useEffect(() => {
@@ -316,10 +333,25 @@ export const App: React.FC = () => {
     .reduce((acc, g) => acc + g.price, 0);
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', height: '100vh', width: '100vw', backgroundColor: 'var(--bg-root)', color: 'var(--text-primary)', overflow: 'hidden' }}>
+    <div className="vault-shell">
       {/* Toast Overlay Notification */}
       {toastMessage && (
-        <div className="glass-panel animate-fade-in" style={{ position: 'fixed', bottom: '24px', right: '24px', padding: '12px 20px', backgroundColor: 'rgba(212, 175, 55, 0.95)', color: '#0b0e14', fontWeight: 700, borderRadius: '8px', zIndex: 300, boxShadow: '0 8px 24px rgba(0,0,0,0.5)' }}>
+        <div
+          className="glass-panel animate-fade-in"
+          style={{
+            position: 'fixed',
+            bottom: '24px',
+            right: '24px',
+            padding: '12px 20px',
+            background: 'linear-gradient(135deg, rgba(226, 185, 84, 0.96) 0%, rgba(196, 150, 44, 0.96) 100%)',
+            color: '#07090e',
+            fontWeight: 700,
+            fontSize: '0.88rem',
+            borderRadius: '11px',
+            zIndex: 300,
+            boxShadow: '0 10px 28px rgba(0, 0, 0, 0.55)',
+          }}
+        >
           {toastMessage}
         </div>
       )}
@@ -342,15 +374,19 @@ export const App: React.FC = () => {
             onLogout={handleLogout}
             onOpenAccountModal={() => setIsAccountModalOpen(true)}
             onOpenUpdateModal={() => setIsUpdateModalOpen(true)}
+            onOpenSecurityModal={() => setIsSecurityModalOpen(true)}
+            securityTelemetry={securityTelemetry}
           />
 
           {/* Main Content Layout */}
-          <div style={{ display: 'flex', flexGrow: 1, overflow: 'hidden' }}>
+          <div style={{ display: 'flex', flexGrow: 1, overflow: 'hidden', position: 'relative', zIndex: 1 }}>
             <Sidebar
               activeTab={activeTab}
               setActiveTab={setActiveTab}
               cartCount={userCart.length}
               libraryCount={userLibrary.length}
+              securityTelemetry={securityTelemetry}
+              onOpenSecurityModal={() => setIsSecurityModalOpen(true)}
             />
 
             <main style={{ flexGrow: 1, overflow: 'hidden', position: 'relative' }}>
@@ -422,6 +458,13 @@ export const App: React.FC = () => {
           <UpdateModal
             isOpen={isUpdateModalOpen}
             onClose={() => setIsUpdateModalOpen(false)}
+          />
+
+          {/* Post-Quantum Vault Security Inspector Modal */}
+          <VaultSecurityModal
+            isOpen={isSecurityModalOpen}
+            onClose={() => setIsSecurityModalOpen(false)}
+            telemetry={securityTelemetry}
           />
         </>
       )}

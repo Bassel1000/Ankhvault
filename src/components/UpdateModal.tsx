@@ -89,32 +89,17 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({ isOpen, onClose, autoC
   if (!isOpen) return null;
 
   return (
-    <div
-      style={{
-        position: 'fixed',
-        top: 0,
-        left: 0,
-        right: 0,
-        bottom: 0,
-        backgroundColor: 'rgba(5, 7, 10, 0.85)',
-        backdropFilter: 'blur(8px)',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        zIndex: 1000,
-        padding: '20px',
-      }}
-    >
+    <div className="modal-backdrop" onClick={!downloading ? onClose : undefined}>
       <div
-        className="glass-panel"
+        className="glass-panel animate-fade-in"
+        onClick={(e) => e.stopPropagation()}
         style={{
           width: '100%',
           maxWidth: '520px',
           padding: '28px',
           borderRadius: '16px',
           position: 'relative',
-          border: '1px solid var(--accent-gold)',
-          boxShadow: '0 0 40px rgba(212, 175, 55, 0.2)',
+          border: '1px solid var(--border-active)',
         }}
       >
         <button
@@ -283,7 +268,7 @@ export const UpdateModal: React.FC<UpdateModalProps> = ({ isOpen, onClose, autoC
             <button
               onClick={handleInstallUpdate}
               disabled={downloading}
-              className="btn-primary"
+              className="btn-gold"
               style={{ padding: '9px 20px', fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: '8px' }}
             >
               <Download size={16} />

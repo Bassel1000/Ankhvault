@@ -172,8 +172,8 @@ app.get('/', (req, res) => {
             <p>Simulated 1:1 USD Stablecoin checkout (USDT & USDC).</p>
           </div>
           <div class="card">
-            <h3>🔒 AES-256 Vault Security</h3>
-            <p>Per-device key generation and AES-256-GCM binary database encryption.</p>
+            <h3>🔒 Post-Quantum Vault (ML-KEM & ML-DSA)</h3>
+            <p>NIST FIPS 203 ML-KEM-768 key encapsulation, FIPS 204 ML-DSA-65 signatures, and ChaCha20-Poly1305 vault encryption.</p>
           </div>
         </div>
       </section>

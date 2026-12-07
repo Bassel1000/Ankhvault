@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, User, KeyRound, Trash2, ShieldAlert, CheckCircle2, Loader2, Edit3 } from 'lucide-react';
+import { X, User, KeyRound, Trash2, ShieldAlert, CheckCircle2, Loader2, Edit3, ShieldCheck } from 'lucide-react';
 import ankhvaultLogo from '../assets/ankhvault-logo.png';
 
 interface AccountModalProps {
@@ -43,7 +43,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
     try {
       const res = await onChangeUsername(newUsername.trim());
       if (res.success) {
-        setMsg({ text: 'Username updated successfully!', type: 'success' });
+        setMsg({ text: 'Username updated and re-signed with ML-DSA-65!', type: 'success' });
       } else {
         setMsg({ text: res.message || 'Username already taken', type: 'error' });
       }
@@ -71,7 +71,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
     try {
       const res = await onChangePassword(newPassword);
       if (res.success) {
-        setMsg({ text: 'Password reset successfully!', type: 'success' });
+        setMsg({ text: 'Password updated & re-sealed with ML-KEM-768!', type: 'success' });
         setNewPassword('');
         setConfirmPassword('');
       } else {
@@ -89,105 +89,132 @@ export const AccountModal: React.FC<AccountModalProps> = ({
     try {
       await onDeleteAccount();
       onClose();
-    } catch (err: any) {
+    } catch {
       setMsg({ text: 'Failed to delete account', type: 'error' });
       setLoading(false);
     }
   };
 
   return (
-    <div style={{ position: 'fixed', inset: 0, backgroundColor: 'rgba(5, 7, 10, 0.9)', backdropFilter: 'blur(16px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 220, padding: '20px' }}>
-      <div className="glass-panel animate-fade-in" style={{ width: '480px', padding: '32px', position: 'relative', border: '1px solid var(--accent-gold)' }}>
-        {/* Close Button */}
-        <button onClick={onClose} style={{ position: 'absolute', right: '20px', top: '20px', background: 'none', border: 'none', color: 'var(--text-muted)', cursor: 'pointer' }}>
+    <div className="modal-backdrop" onClick={onClose}>
+      <div
+        className="glass-panel animate-fade-in"
+        onClick={(e) => e.stopPropagation()}
+        style={{
+          width: '100%',
+          maxWidth: '500px',
+          padding: '32px',
+          position: 'relative',
+          border: '1px solid var(--border-active)',
+        }}
+      >
+        <button
+          type="button"
+          onClick={onClose}
+          className="btn-ghost"
+          style={{ position: 'absolute', right: '18px', top: '18px', padding: '6px' }}
+        >
           <X size={20} />
         </button>
 
         {/* Modal Header */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '24px' }}>
-          <img src={ankhvaultLogo} alt="Ankhvault Logo" style={{ width: '48px', height: '48px', objectFit: 'contain', filter: 'drop-shadow(0 0 10px rgba(212, 175, 55, 0.5))' }} />
+        <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '22px' }}>
+          <div
+            style={{
+              width: '48px',
+              height: '48px',
+              borderRadius: '14px',
+              background: 'var(--accent-gold-soft)',
+              border: '1px solid var(--border-active)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <img src={ankhvaultLogo} alt="Ankhvault Logo" style={{ width: '32px', height: '32px', objectFit: 'contain' }} />
+          </div>
           <div>
-            <h2 style={{ fontFamily: 'var(--font-cinzel)', color: 'var(--accent-gold)', fontSize: '1.4rem', fontWeight: 700 }}>
+            <h2 style={{ fontFamily: 'var(--font-cinzel)', color: 'var(--accent-gold)', fontSize: '1.35rem', fontWeight: 700 }}>
               ACCOUNT MANAGEMENT
             </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>
-              Vault Identity & Cloud Sync Settings
+              Vault Identity &amp; Cloud Sync Settings
             </p>
           </div>
         </div>
 
         {/* Settings Tab Selector */}
-        <div style={{ display: 'flex', gap: '8px', marginBottom: '24px', borderBottom: '1px solid var(--border-stroke)', paddingBottom: '12px' }}>
+        <div style={{ display: 'flex', gap: '8px', marginBottom: '22px', borderBottom: '1px solid var(--border-subtle)', paddingBottom: '14px' }}>
           <button
             type="button"
-            onClick={() => { setActiveTab('profile'); setMsg(null); }}
-            style={{
-              padding: '6px 14px',
-              borderRadius: '6px',
-              border: activeTab === 'profile' ? '1px solid var(--accent-gold)' : '1px solid transparent',
-              backgroundColor: activeTab === 'profile' ? 'rgba(212, 175, 55, 0.15)' : 'transparent',
-              color: activeTab === 'profile' ? 'var(--accent-gold)' : 'var(--text-secondary)',
-              fontWeight: 600,
-              fontSize: '0.82rem',
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '6px',
+            className={`filter-pill ${activeTab === 'profile' ? 'active' : ''}`}
+            onClick={() => {
+              setActiveTab('profile');
+              setMsg(null);
             }}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
           >
-            <User size={15} />
-            Username Profile
+            <User size={14} />
+            Profile
           </button>
 
           <button
             type="button"
-            onClick={() => { setActiveTab('password'); setMsg(null); }}
-            style={{
-              padding: '6px 14px',
-              borderRadius: '6px',
-              border: activeTab === 'password' ? '1px solid var(--accent-gold)' : '1px solid transparent',
-              backgroundColor: activeTab === 'password' ? 'rgba(212, 175, 55, 0.15)' : 'transparent',
-              color: activeTab === 'password' ? 'var(--accent-gold)' : 'var(--text-secondary)',
-              fontWeight: 600,
-              fontSize: '0.82rem',
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '6px',
+            className={`filter-pill ${activeTab === 'password' ? 'active' : ''}`}
+            onClick={() => {
+              setActiveTab('password');
+              setMsg(null);
             }}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
           >
-            <KeyRound size={15} />
-            Reset Password
+            <KeyRound size={14} />
+            Password
           </button>
 
           <button
             type="button"
-            onClick={() => { setActiveTab('danger'); setMsg(null); }}
+            onClick={() => {
+              setActiveTab('danger');
+              setMsg(null);
+            }}
             style={{
-              padding: '6px 14px',
-              borderRadius: '6px',
+              padding: '7px 14px',
+              borderRadius: '999px',
               border: activeTab === 'danger' ? '1px solid #ef4444' : '1px solid transparent',
-              backgroundColor: activeTab === 'danger' ? 'rgba(239, 68, 68, 0.15)' : 'transparent',
-              color: activeTab === 'danger' ? '#ef4444' : 'var(--text-muted)',
+              background: activeTab === 'danger' ? 'var(--accent-danger-soft)' : 'transparent',
+              color: activeTab === 'danger' ? '#fca5a5' : 'var(--text-muted)',
               fontWeight: 600,
-              fontSize: '0.82rem',
+              fontSize: '0.8rem',
               cursor: 'pointer',
-              display: 'flex',
+              display: 'inline-flex',
               alignItems: 'center',
               gap: '6px',
               marginLeft: 'auto',
             }}
           >
-            <Trash2 size={15} />
-            Delete Account
+            <Trash2 size={14} />
+            Delete
           </button>
         </div>
 
         {/* Message Banner */}
         {msg && (
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 14px', borderRadius: '8px', marginBottom: '16px', fontSize: '0.85rem', backgroundColor: msg.type === 'error' ? 'rgba(239, 68, 68, 0.15)' : 'rgba(16, 185, 129, 0.15)', border: msg.type === 'error' ? '1px solid rgba(239, 68, 68, 0.3)' : '1px solid rgba(16, 185, 129, 0.3)', color: msg.type === 'error' ? '#ef4444' : 'var(--accent-emerald)' }}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '8px',
+              padding: '10px 14px',
+              borderRadius: '10px',
+              marginBottom: '16px',
+              fontSize: '0.84rem',
+              background: msg.type === 'error' ? 'var(--accent-danger-soft)' : 'var(--accent-emerald-soft)',
+              border: msg.type === 'error' ? '1px solid rgba(239, 68, 68, 0.35)' : '1px solid rgba(16, 185, 129, 0.35)',
+              color: msg.type === 'error' ? '#fca5a5' : '#a7f3d0',
+            }}
+          >
             {msg.type === 'error' ? <ShieldAlert size={16} /> : <CheckCircle2 size={16} />}
-            {msg.text}
+            <span>{msg.text}</span>
           </div>
         )}
 
@@ -199,21 +226,22 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                 Change Username
               </label>
               <div style={{ position: 'relative' }}>
-                <Edit3 size={16} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
+                <Edit3 size={15} style={{ position: 'absolute', left: '13px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-muted)' }} />
                 <input
                   type="text"
+                  className="input-vault"
                   value={newUsername}
                   onChange={(e) => setNewUsername(e.target.value)}
                   placeholder="New Username"
-                  style={{ width: '100%', padding: '10px 12px 10px 36px', backgroundColor: 'rgba(11, 14, 20, 0.85)', border: '1px solid var(--border-stroke)', borderRadius: '8px', color: 'var(--text-primary)', outline: 'none' }}
+                  style={{ paddingLeft: '38px' }}
                 />
               </div>
-              <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginTop: '4px', display: 'block' }}>
-                Updates your handle across local vault and cloud games library.
+              <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginTop: '6px', display: 'block' }}>
+                Updates your handle across the local PQC vault and Supabase cloud library.
               </span>
             </div>
 
-            <button className="btn-gold" type="submit" disabled={loading} style={{ justifyContent: 'center', padding: '12px', fontSize: '0.9rem' }}>
+            <button className="btn-gold" type="submit" disabled={loading} style={{ padding: '12px', fontSize: '0.9rem' }}>
               {loading ? <Loader2 size={18} className="animate-spin" /> : 'Save New Username'}
             </button>
           </form>
@@ -228,10 +256,10 @@ export const AccountModal: React.FC<AccountModalProps> = ({
               </label>
               <input
                 type="password"
+                className="input-vault"
                 value={newPassword}
                 onChange={(e) => setNewPassword(e.target.value)}
                 placeholder="Enter new password"
-                style={{ width: '100%', padding: '10px 12px', backgroundColor: 'rgba(11, 14, 20, 0.85)', border: '1px solid var(--border-stroke)', borderRadius: '8px', color: 'var(--text-primary)', outline: 'none' }}
               />
             </div>
 
@@ -241,38 +269,73 @@ export const AccountModal: React.FC<AccountModalProps> = ({
               </label>
               <input
                 type="password"
+                className="input-vault"
                 value={confirmPassword}
                 onChange={(e) => setConfirmPassword(e.target.value)}
                 placeholder="Re-enter new password"
-                style={{ width: '100%', padding: '10px 12px', backgroundColor: 'rgba(11, 14, 20, 0.85)', border: '1px solid var(--border-stroke)', borderRadius: '8px', color: 'var(--text-primary)', outline: 'none' }}
               />
             </div>
 
-            <button className="btn-gold" type="submit" disabled={loading} style={{ justifyContent: 'center', padding: '12px', fontSize: '0.9rem' }}>
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                fontSize: '0.74rem',
+                fontFamily: 'var(--font-mono)',
+                color: '#7ee8d6',
+              }}
+            >
+              <ShieldCheck size={14} color="var(--accent-emerald)" />
+              <span>Derived via SHAKE256-KDF &amp; signed with ML-DSA-65</span>
+            </div>
+
+            <button className="btn-gold" type="submit" disabled={loading} style={{ padding: '12px', fontSize: '0.9rem' }}>
               {loading ? <Loader2 size={18} className="animate-spin" /> : 'Update Password'}
             </button>
           </form>
         )}
 
-        {/* Tab 3: Danger Zone (Delete Account) */}
+        {/* Tab 3: Danger Zone */}
         {activeTab === 'danger' && (
           <div style={{ textAlign: 'center' }}>
-            <div style={{ width: '56px', height: '56px', borderRadius: '50%', backgroundColor: 'rgba(239, 68, 68, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px auto' }}>
+            <div
+              style={{
+                width: '56px',
+                height: '56px',
+                borderRadius: '16px',
+                background: 'var(--accent-danger-soft)',
+                border: '1px solid rgba(239, 68, 68, 0.35)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                margin: '0 auto 16px auto',
+              }}
+            >
               <ShieldAlert size={28} color="#ef4444" />
             </div>
 
-            <h3 style={{ color: '#ef4444', fontSize: '1.2rem', fontWeight: 700, marginBottom: '8px' }}>
+            <h3 style={{ color: '#fca5a5', fontSize: '1.15rem', fontWeight: 700, marginBottom: '8px' }}>
               PERMANENT ACCOUNT DELETION
             </h3>
-            <p style={{ color: 'var(--text-secondary)', fontSize: '0.86rem', lineHeight: 1.5, marginBottom: '24px' }}>
-              Deleting your account will permanently erase your local encrypted database profile and your Supabase cloud library records for <strong>{currentUsername}</strong>.
+            <p style={{ color: 'var(--text-secondary)', fontSize: '0.86rem', lineHeight: 1.55, marginBottom: '22px' }}>
+              Deleting your account will permanently erase your local post-quantum vault profile and your Supabase cloud library records for <strong>{currentUsername}</strong>.
             </p>
 
             {!showConfirmDelete ? (
               <button
                 type="button"
                 onClick={() => setShowConfirmDelete(true)}
-                style={{ width: '100%', padding: '12px', backgroundColor: 'rgba(239, 68, 68, 0.2)', border: '1px solid #ef4444', color: '#ef4444', fontWeight: 700, borderRadius: '8px', cursor: 'pointer' }}
+                style={{
+                  width: '100%',
+                  padding: '12px',
+                  background: 'var(--accent-danger-soft)',
+                  border: '1px solid #ef4444',
+                  color: '#fca5a5',
+                  fontWeight: 700,
+                  borderRadius: '10px',
+                  cursor: 'pointer',
+                }}
               >
                 I want to delete my account
               </button>
@@ -291,9 +354,22 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   type="button"
                   onClick={handleDelete}
                   disabled={loading}
-                  style={{ flex: 1, padding: '12px', backgroundColor: '#ef4444', border: 'none', color: '#fff', fontWeight: 700, borderRadius: '8px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px' }}
+                  style={{
+                    flex: 1,
+                    padding: '12px',
+                    backgroundColor: '#dc2626',
+                    border: 'none',
+                    color: '#fff',
+                    fontWeight: 700,
+                    borderRadius: '10px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '6px',
+                  }}
                 >
-                  {loading ? <Loader2 size={18} className="animate-spin" /> : 'Confirm Permanent Deletion'}
+                  {loading ? <Loader2 size={18} className="animate-spin" /> : 'Confirm Deletion'}
                 </button>
               </div>
             )}

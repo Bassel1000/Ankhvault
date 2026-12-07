@@ -64,10 +64,10 @@ export const X402CheckoutModal: React.FC<X402CheckoutModalProps> = ({
   };
 
   return (
-    <div style={{ position: 'fixed', inset: 0, backgroundColor: 'rgba(5, 7, 10, 0.88)', backdropFilter: 'blur(12px)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 100, padding: '20px' }}>
-      <div className="glass-panel animate-fade-in" style={{ width: '540px', maxHeight: '90vh', overflowY: 'auto', padding: '32px', position: 'relative', border: '1px solid var(--accent-gold)' }}>
+    <div className="modal-backdrop" onClick={onClose}>
+      <div className="glass-panel animate-fade-in" onClick={(e) => e.stopPropagation()} style={{ width: '540px', maxHeight: '90vh', overflowY: 'auto', padding: '32px', position: 'relative', border: '1px solid var(--border-active)' }}>
         {/* Close Button */}
-        <button onClick={onClose} style={{ position: 'absolute', right: '20px', top: '20px', background: 'none', border: 'none', color: 'var(--text-muted)', cursor: 'pointer' }}>
+        <button type="button" onClick={onClose} className="btn-ghost" style={{ position: 'absolute', right: '18px', top: '18px', padding: '6px' }}>
           <X size={20} />
         </button>
 
@@ -225,19 +225,11 @@ export const X402CheckoutModal: React.FC<X402CheckoutModalProps> = ({
           </div>
           <input
             type="text"
+            className="input-vault"
             placeholder="Paste tx hash or click 'Auto-fill Demo Hash'"
             value={txHash}
             onChange={(e) => setTxHash(e.target.value)}
-            style={{
-              width: '100%',
-              padding: '10px 12px',
-              backgroundColor: 'rgba(11, 14, 20, 0.85)',
-              border: '1px solid var(--border-stroke)',
-              borderRadius: '8px',
-              color: 'var(--text-primary)',
-              fontSize: '0.85rem',
-              outline: 'none',
-            }}
+            style={{ fontSize: '0.85rem', fontFamily: 'var(--font-mono)' }}
           />
         </div>
 

@@ -1,15 +1,22 @@
 pub mod catalog;
 pub mod db;
 pub mod installer;
+pub mod pqc;
 pub mod web3;
 
 use catalog::{get_default_catalog, GameItem};
 use db::DatabaseManager;
+use pqc::SecurityTelemetry;
 use tauri::{AppHandle, State};
 use web3::VerificationResult;
 
 struct AppState {
     db: DatabaseManager,
+}
+
+#[tauri::command]
+fn get_security_telemetry(state: State<'_, AppState>) -> SecurityTelemetry {
+    state.db.get_security_telemetry()
 }
 
 #[tauri::command]
@@ -106,6 +113,7 @@ pub fn run() {
         .plugin(tauri_plugin_updater::Builder::new().build())
         .manage(AppState { db })
         .invoke_handler(tauri::generate_handler![
+            get_security_telemetry,
             register_user,
             authenticate_user,
             change_username,
