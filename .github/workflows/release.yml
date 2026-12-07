@@ -34,6 +34,20 @@ jobs:
         with:
           tagName: v__VERSION__
           releaseName: "Ankhvault Launcher v__VERSION__"
-          releaseBody: "Automated Release - Download latest launcher build below."
+          releaseBody: |
+            ## ☥ Ankhvault v__VERSION__ — Post-Quantum Vault & Refined Neo-Egyptian Luxury UI
+
+            ### 🔒 Post-Quantum Security Upgrade (NIST FIPS 203 & 204)
+            - **ML-KEM-768 (FIPS 203)** key encapsulation paired with **ChaCha20-Poly1305** authenticated payload encryption (replaces legacy AES-256-GCM)
+            - **ML-DSA-65 (FIPS 204)** digital signatures authenticating the encrypted vault envelope and every user credential record (replaces legacy SHA-256)
+            - **SHAKE256-KDF (FIPS 202)** 100,000-round salted password derivation
+            - Resolved all npm Dependabot security alerts (`0 vulnerabilities`)
+
+            ### 🎨 Refined Neo-Egyptian Luxury UI
+            - Upgraded obsidian, brushed gold, and scarab teal glassmorphism design system
+            - New live **Post-Quantum Vault Security Inspector** modal showing ML-KEM-768 & ML-DSA-65 fingerprints and verification status
+            - Cinematic Store Hero banner, category filter pills, jewel-tone game cards, Library stats/filters, and two-column x402 Cart summary
+
+            Download the Windows installer (`.exe` or `.msi`) below to install and preview Ankhvault.
           releaseDraft: false
           prerelease: false

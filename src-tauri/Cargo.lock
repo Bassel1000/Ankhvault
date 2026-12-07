@@ -54,7 +54,7 @@ dependencies = [
 
 [[package]]
 name = "ankhvault-launcher"
-version = "1.0.3"
+version = "1.1.0"
 dependencies = [
  "base64 0.21.7",
  "chrono",
