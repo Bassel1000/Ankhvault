@@ -159,7 +159,7 @@ fn unzip_archive(zip_file: &Path, dest_dir: &Path) -> Result<(), String> {
             None => continue,
         };
 
-        if file.name().ends_with('/') {
+        if file.name().map_err(|e| e.to_string())?.ends_with('/') {
             fs::create_dir_all(&outpath).map_err(|e| e.to_string())?;
         } else {
             if let Some(p) = outpath.parent() {
