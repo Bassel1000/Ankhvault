@@ -12,7 +12,7 @@
 [![UI](https://img.shields.io/badge/UI-REACT%20%2B%20GLASSMORPHISM-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=react)](https://react.dev/)
 [![Security](https://img.shields.io/badge/SECURITY-ML--KEM--768%20%2B%20ML--DSA--65-06080d?style=for-the-badge&labelColor=10b981&logoColor=06080d&logo=letsencrypt)](#key-features-enterprise-)
 [![Payments](https://img.shields.io/badge/PAYMENTS-X402%20PROTOCOL-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=ethereum)](#key-features-enterprise-)
-[![Studio](https://img.shields.io/badge/STUDIO-DUAT%20STUDIO-06080d?style=for-the-badge&labelColor=e2b954&logoColor=06080d&logo=github)](https://github.com/Duat-Studio)
+[![Studio](https://img.shields.io/badge/STUDIO-DUAT%20STUDIO-06080d?style=for-the-badge&labelColor=e2b954&logoColor=06080d)](#organization)
 [![License](https://img.shields.io/badge/LICENSE-MIT-06080d?style=for-the-badge&labelColor=e2b954&logoColor=06080d)](#license)
 
 <br />
@@ -51,12 +51,10 @@
 
 <br />
 
-**Ankhvault** *(a flagship product by [**Duat Studio**](https://github.com/Duat-Studio))* is a next-generation desktop gaming launcher, store, and game platform built with **Rust + Tauri 2.0** and **React Refined Neo-Egyptian Glassmorphism**. Designed with a mythic, quiet, guardian-of-the-vault aesthetic, Ankhvault combines ultra-modern obsidian-and-gold glassmorphism styling with high-performance GPU-accelerated graphics, a **Post-Quantum ML-KEM-768 + ML-DSA-65 encrypted & signed persistent database**, an **x402 Payment Protocol Gateway (Demo)** (supporting USDT and USDC simulated Web3 settlement), automated ZIP package extraction, and native game process management.
+**Ankhvault** *(a flagship concept by **Duat Studio**)* is a next-generation desktop gaming launcher, store, and game platform built with **Rust + Tauri 2.0** and **React Refined Neo-Egyptian Glassmorphism**. Designed with a mythic, quiet, guardian-of-the-vault aesthetic, Ankhvault combines ultra-modern obsidian-and-gold glassmorphism styling with high-performance GPU-accelerated graphics, a **Post-Quantum ML-KEM-768 + ML-DSA-65 encrypted & signed persistent database**, an **x402 Payment Protocol Gateway (Demo)** (supporting USDT and USDC simulated Web3 settlement), automated ZIP package extraction, and native game process management.
 
 <div align="center">
-  <a href="https://github.com/Duat-Studio">
-    <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="320" />
-  </a>
+  <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="320" />
 </div>
 
 <br />
