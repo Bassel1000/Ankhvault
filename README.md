@@ -8,21 +8,25 @@
 
 <br />
 
-[![Rust](https://img.shields.io/badge/Rust-Tauri%202.0-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=rust)](https://tauri.app/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-React%20UI-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=typescript)](https://www.typescriptlang.org/)
-![Security](https://img.shields.io/badge/Security-Post--Quantum-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=letsencrypt)
+[![Rust](https://img.shields.io/badge/RUST-TAURI%202.0-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=rust)](https://tauri.app/)
+[![UI](https://img.shields.io/badge/UI-REACT%20%2B%20GLASSMORPHISM-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=react)](https://react.dev/)
+[![Security](https://img.shields.io/badge/SECURITY-ML--KEM--768%20%2B%20ML--DSA--65-06080d?style=for-the-badge&labelColor=10b981&logoColor=06080d&logo=letsencrypt)](#key-features-enterprise-)
+[![Payments](https://img.shields.io/badge/PAYMENTS-X402%20PROTOCOL-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=ethereum)](#key-features-enterprise-)
+[![Studio](https://img.shields.io/badge/STUDIO-DUAT%20STUDIO-06080d?style=for-the-badge&labelColor=e2b954&logoColor=06080d&logo=github)](https://github.com/Duat-Studio)
+[![License](https://img.shields.io/badge/LICENSE-MIT-06080d?style=for-the-badge&labelColor=e2b954&logoColor=06080d)](#license)
+
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg?v=5" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg?v=5" />
-  <img alt="Post-quantum desktop gaming launcher and digital storefront built with Rust, Tauri 2.0, and React using ML-KEM-768 and ML-DSA-65." src="./.github/assets/plaque-dark.svg?v=5" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg?v=6" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg?v=6" />
+  <img alt="Next-Generation Desktop Gaming Launcher & Store — A flagship product by Duat Studio." src="./.github/assets/plaque-dark.svg?v=6" width="100%" />
 </picture>
 
 <p>
-  <a href="#about-ankhvault"><b>I · About Ankhvault</b></a> ·
-  <a href="#studio-product-brand-ide"><b>II · Studio</b></a> ·
-  <a href="#key-features-enterprise-"><b>III · Key</b></a> ·
+  <a href="#about-ankhvault"><b>I · About</b></a> ·
+  <a href="#studio-product-brand-ide"><b>II · Brand</b></a> ·
+  <a href="#key-features-enterprise-"><b>III · Features</b></a> ·
   <a href="#build-running-instructio"><b>IV · Build</b></a> ·
   <a href="#organization"><b>V · Organization</b></a> ·
   <a href="#workspace-repositories"><b>VI · Workspace</b></a> ·
@@ -40,29 +44,19 @@
   <img alt="I · About Ankhvault" src="./.github/assets/sec-about-ankhvault-dark.svg?v=5" width="100%" />
 </picture>
 
-<a href="https://github.com/Duat-Studio">
-    <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="340" />
-  </a>
-  <br /><br />
+<div align="center">
+  <br />
   <img src="assets/Ankhvault%20Logo.png" alt="Ankhvault Logo" width="160" />
-  
-  # ☥ Ankhvault
-  ### Next-Generation Desktop Gaming Launcher & Store
-  *A flagship product by **Duat Studio***
-
-  [![Rust](https://img.shields.io/badge/Rust-Tauri%202.0-orange.svg)](https://tauri.app/)
-  [![UI](https://img.shields.io/badge/UI-React%20%2B%20CSS%20Glassmorphism-blue.svg)]()
-  [![Security](https://img.shields.io/badge/Security-ML--KEM--768%20%2B%20ML--DSA--65-green.svg)]()
-  [![Payments](https://img.shields.io/badge/Payments-x402%20Protocol%20(Demo)-indigo.svg)]()
-  [![Company](https://img.shields.io/badge/Studio-Duat%20Studio-gold.svg)]()
-  [![License](https://img.shields.io/badge/License-MIT-green.svg)]()
-
 </div>
 
-**Ankhvault** (by **Duat Studio**) is a state-of-the-art desktop gaming launcher, store, and game platform built with **Rust + Tauri 2.0** and **React Refined Neo-Egyptian Glassmorphism**. Designed with a mythic, quiet, guardian-of-the-vault aesthetic, Ankhvault combines ultra-modern obsidian-and-gold glassmorphism styling with high-performance GPU-accelerated graphics, a **Post-Quantum ML-KEM-768 + ML-DSA-65 encrypted & signed persistent database**, an **x402 Payment Protocol Gateway (Demo)** (supporting USDT and USDC simulated Web3 settlement), automated ZIP package extraction, and native game process management.
+<br />
+
+**Ankhvault** *(a flagship product by [**Duat Studio**](https://github.com/Duat-Studio))* is a next-generation desktop gaming launcher, store, and game platform built with **Rust + Tauri 2.0** and **React Refined Neo-Egyptian Glassmorphism**. Designed with a mythic, quiet, guardian-of-the-vault aesthetic, Ankhvault combines ultra-modern obsidian-and-gold glassmorphism styling with high-performance GPU-accelerated graphics, a **Post-Quantum ML-KEM-768 + ML-DSA-65 encrypted & signed persistent database**, an **x402 Payment Protocol Gateway (Demo)** (supporting USDT and USDC simulated Web3 settlement), automated ZIP package extraction, and native game process management.
 
 <div align="center">
-  <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="320" />
+  <a href="https://github.com/Duat-Studio">
+    <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="320" />
+  </a>
 </div>
 
 <br />
