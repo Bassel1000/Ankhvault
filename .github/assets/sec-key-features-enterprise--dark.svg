@@ -1,57 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 46" width="900" height="46" role="img" aria-label="III · KEY FEATURES &amp; ENTERPRISE SECURITY">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 46" width="900" height="46" role="img" aria-label="III · KEY FEATURES &amp;AMP; ENTERPRISE SECURITY">
   <defs>
     <linearGradient id="secBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1017"/>
-      <stop offset="100%" stop-color="#07080c"/>
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#06080d"/>
     </linearGradient>
     <linearGradient id="secEdge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e5be62" stop-opacity="0.95"/><stop offset="45%" stop-color="#d4a843" stop-opacity="0.45"/><stop offset="100%" stop-color="#d4a843" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#e2b954" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#1ab2c0" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#1ab2c0" stop-opacity="0.05"/>
     </linearGradient>
     <style>
-      .num { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 2.8px; fill: #d4a843; }
-      .secTitle { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: 700; letter-spacing: 3px; fill: #f3efe6; }
+      .num { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 2.8px; fill: #e2b954; }
+      .secTitle { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: 700; letter-spacing: 3px; fill: #f4efe4; }
       .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
       .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
       .trace { stroke-dasharray: 12 220; animation: flow 4.2s linear infinite; }
       .topGlint { stroke-dasharray: 22 860; animation: topFlow 6s linear infinite; }
-      @keyframes pulseGlow {
-        0%, 100% { opacity: 0.4; }
-        50% { opacity: 1; }
-      }
-      @keyframes flow {
-        0% { stroke-dashoffset: 232; }
-        100% { stroke-dashoffset: 0; }
-      }
-      @keyframes topFlow {
-        0% { stroke-dashoffset: 882; }
-        100% { stroke-dashoffset: 0; }
-      }
+      @keyframes pulseGlow { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes flow { 0% { stroke-dashoffset: 232; } 100% { stroke-dashoffset: 0; } }
+      @keyframes topFlow { 0% { stroke-dashoffset: 882; } 100% { stroke-dashoffset: 0; } }
     </style>
   </defs>
 
-  <!-- Designed Frame -->
-  <rect x="1" y="2" width="898" height="42" rx="8" fill="url(#secBg)" stroke="#3a2f1d" stroke-width="1.2"/>
-  <rect x="1" y="2" width="5" height="42" rx="2.5" fill="#d4a843"/>
+  <rect x="1" y="2" width="898" height="42" rx="8" fill="url(#secBg)" stroke="#243840" stroke-width="1.2"/>
+  <rect x="1" y="2" width="5" height="42" rx="2.5" fill="#e2b954"/>
   <line x1="16" y1="2" x2="884" y2="2" stroke="url(#secEdge)" stroke-width="1.4"/>
-  <line class="topGlint" x1="16" y1="2" x2="884" y2="2" stroke="#f7df9c" stroke-width="1.6" stroke-linecap="round"/>
+  <line class="topGlint" x1="16" y1="2" x2="884" y2="2" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- Left Pulsing Diamond & Numeral -->
-  <polygon class="pulse" points="24,18 29,23 24,28 19,23" fill="#f7df9c"/>
+  <polygon class="pulse" points="24,18 29,23 24,28 19,23" fill="#10b981"/>
   <text x="40" y="27" class="num">III</text>
-  <line x1="78" y1="13" x2="78" y2="33" stroke="#d4a843" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="78" y1="13" x2="78" y2="33" stroke="#e2b954" stroke-opacity="0.38" stroke-width="1"/>
 
-  <!-- Section Title -->
-  <text x="94" y="28" class="secTitle">KEY FEATURES &amp; ENTERPRISE SECURITY</text>
+  <text x="94" y="28" class="secTitle">KEY FEATURES &amp;AMP; ENTERPRISE SECURITY</text>
 
-  <!-- Right Animated Circuit Trace & Corner Bracket -->
-  <g fill="none" stroke="#d4a843" stroke-width="1.1" stroke-opacity="0.32">
+  <g fill="none" stroke="#1ab2c0" stroke-width="1.1" stroke-opacity="0.38">
     <path d="M 670 23 L 760 23 L 774 15 L 848 15"/>
     <path d="M 730 23 L 750 31 L 848 31"/>
   </g>
-  <path class="trace" fill="none" stroke="#f7df9c" stroke-width="1.7" stroke-linecap="round" d="M 670 23 L 760 23 L 774 15 L 848 15"/>
-  <circle class="pulseDelay" cx="848" cy="15" r="2.5" fill="#f7df9c"/>
-  <circle class="pulse" cx="848" cy="31" r="2.2" fill="#d4a843"/>
-  <g stroke="#d4a843" stroke-opacity="0.65" stroke-width="1.3" fill="none">
+  <path class="trace" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" d="M 670 23 L 760 23 L 774 15 L 848 15"/>
+  <circle class="pulseDelay" cx="848" cy="15" r="2.6" fill="#1ab2c0"/>
+  <circle class="pulse" cx="848" cy="31" r="2.2" fill="#e2b954"/>
+  <g stroke="#e2b954" stroke-opacity="0.65" stroke-width="1.3" fill="none">
     <path d="M 874 10 L 886 10 L 886 22"/>
     <path d="M 874 36 L 886 36 L 886 24"/>
   </g>

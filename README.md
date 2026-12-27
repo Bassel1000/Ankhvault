@@ -1,22 +1,22 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
-  <img alt="ANKHVAULT — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg?v=5" />
+  <img alt="ANKHVAULT — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg?v=5" width="100%" />
 </picture>
 
 <br />
 
-[![Rust](https://img.shields.io/badge/Rust-Tauri%202.0-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=rust)](https://tauri.app/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-React%20UI-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=typescript)](https://www.typescriptlang.org/)
-![Security](https://img.shields.io/badge/Security-Post--Quantum-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=letsencrypt)
+[![Rust](https://img.shields.io/badge/Rust-Tauri%202.0-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=rust)](https://tauri.app/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-React%20UI-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=typescript)](https://www.typescriptlang.org/)
+![Security](https://img.shields.io/badge/Security-Post--Quantum-06080d?style=for-the-badge&labelColor=1ab2c0&logoColor=06080d&logo=letsencrypt)
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg" />
-  <img alt="Post-quantum desktop gaming launcher and digital storefront built with Rust, Tauri 2.0, and React using ML-KEM-768 and ML-DSA-65." src="./.github/assets/plaque-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg?v=5" />
+  <img alt="Post-quantum desktop gaming launcher and digital storefront built with Rust, Tauri 2.0, and React using ML-KEM-768 and ML-DSA-65." src="./.github/assets/plaque-dark.svg?v=5" width="100%" />
 </picture>
 
 <p>
@@ -35,9 +35,9 @@
 
 <a id="about-ankhvault"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-about-ankhvault-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-about-ankhvault-light.svg" />
-  <img alt="I · About Ankhvault" src="./.github/assets/sec-about-ankhvault-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-about-ankhvault-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-about-ankhvault-light.svg?v=5" />
+  <img alt="I · About Ankhvault" src="./.github/assets/sec-about-ankhvault-dark.svg?v=5" width="100%" />
 </picture>
 
 <a href="https://github.com/Duat-Studio">
@@ -69,9 +69,9 @@
 
 <a id="studio-product-brand-ide"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-studio-product-brand-ide-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-studio-product-brand-ide-light.svg" />
-  <img alt="II · Studio & Product Brand Identity" src="./.github/assets/sec-studio-product-brand-ide-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-studio-product-brand-ide-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-studio-product-brand-ide-light.svg?v=5" />
+  <img alt="II · Studio & Product Brand Identity" src="./.github/assets/sec-studio-product-brand-ide-dark.svg?v=5" width="100%" />
 </picture>
 
 Ankhvault features a custom dual-palette design system tailored for modern high-DPI displays:
@@ -85,9 +85,9 @@ Ankhvault features a custom dual-palette design system tailored for modern high-
 
 <a id="key-features-enterprise-"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-key-features-enterprise--dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-key-features-enterprise--light.svg" />
-  <img alt="III · Key Features & Enterprise Security" src="./.github/assets/sec-key-features-enterprise--dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-key-features-enterprise--dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-key-features-enterprise--light.svg?v=5" />
+  <img alt="III · Key Features & Enterprise Security" src="./.github/assets/sec-key-features-enterprise--dark.svg?v=5" width="100%" />
 </picture>
 
 - ⚡ **Rust + Tauri 2.0 Engine Performance**:
@@ -117,9 +117,9 @@ Ankhvault features a custom dual-palette design system tailored for modern high-
 
 <a id="build-running-instructio"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-build-running-instructio-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-build-running-instructio-light.svg" />
-  <img alt="IV · Build & Running Instructions" src="./.github/assets/sec-build-running-instructio-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-build-running-instructio-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-build-running-instructio-light.svg?v=5" />
+  <img alt="IV · Build & Running Instructions" src="./.github/assets/sec-build-running-instructio-dark.svg?v=5" width="100%" />
 </picture>
 
 ### Requirements
@@ -137,9 +137,9 @@ npm run tauri:dev
 
 <a id="organization"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-organization-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-organization-light.svg" />
-  <img alt="V · Organization" src="./.github/assets/sec-organization-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-organization-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-organization-light.svg?v=5" />
+  <img alt="V · Organization" src="./.github/assets/sec-organization-dark.svg?v=5" width="100%" />
 </picture>
 
 <div align="center">
@@ -153,9 +153,9 @@ npm run tauri:dev
 
 <a id="workspace-repositories"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-workspace-repositories-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-workspace-repositories-light.svg" />
-  <img alt="VI · Workspace & Repositories" src="./.github/assets/sec-workspace-repositories-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-workspace-repositories-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-workspace-repositories-light.svg?v=5" />
+  <img alt="VI · Workspace & Repositories" src="./.github/assets/sec-workspace-repositories-dark.svg?v=5" width="100%" />
 </picture>
 
 | Repository / Directory | Purpose | Remote URL |
@@ -169,9 +169,9 @@ For detailed workspace mapping, see [REPOSITORY_MAP.md](REPOSITORY_MAP.md).
 
 <a id="license"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-license-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-license-light.svg" />
-  <img alt="VII · License" src="./.github/assets/sec-license-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-license-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-license-light.svg?v=5" />
+  <img alt="VII · License" src="./.github/assets/sec-license-dark.svg?v=5" width="100%" />
 </picture>
 
 Distributed under the **MIT License**. See `LICENSE` for details.
@@ -181,9 +181,9 @@ Distributed under the **MIT License**. See `LICENSE` for details.
 <div align="center">
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=4" />
-    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=4" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=5" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=5" />
+    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=5" width="100%" />
   </picture>
 
 </div>

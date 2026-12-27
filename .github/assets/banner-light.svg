@@ -1,106 +1,99 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="ANKHVAULT — Neo-Pharaonic Cyber-Cartouche">
   <defs>
-    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbf8f1"/>
-      <stop offset="50%" stop-color="#f6f1e7"/>
-      <stop offset="100%" stop-color="#efe6d5"/>
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f3"/>
+      <stop offset="50%" stop-color="#f1f5f4"/>
+      <stop offset="100%" stop-color="#e7efee"/>
     </linearGradient>
-    <linearGradient id="bronzeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7c5208"/>
-      <stop offset="30%" stop-color="#b88214"/>
-      <stop offset="50%" stop-color="#d49b24"/>
+      <stop offset="30%" stop-color="#b8892a"/>
+      <stop offset="50%" stop-color="#d4af37"/>
       <stop offset="70%" stop-color="#9e6d0e"/>
       <stop offset="100%" stop-color="#6e4806"/>
     </linearGradient>
-    <linearGradient id="sandFade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#b88214" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#b88214" stop-opacity="0.01"/>
+    <linearGradient id="pyrFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0e7490" stop-opacity="0.02"/>
     </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b8892a" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#b8892a" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#faf8f3" stop-opacity="0"/>
+    </radialGradient>
     <style>
-      .title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 34px; letter-spacing: 7.0px; fill: url(#bronzeGrad); }
+      .title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 34px; letter-spacing: 7.0px; fill: url(#titleGrad); }
       .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
       .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
-      .trace { stroke-dasharray: 8 160; animation: flow 5s linear infinite; }
-      .traceRev { stroke-dasharray: 8 160; animation: flowRev 5s linear infinite; }
-      @keyframes pulseGlow {
-        0%, 100% { opacity: 0.4; }
-        50% { opacity: 1; }
-      }
-      @keyframes flow {
-        0% { stroke-dashoffset: 168; }
-        100% { stroke-dashoffset: 0; }
-      }
-      @keyframes flowRev {
-        0% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: 168; }
-      }
+      .trace { stroke-dasharray: 10 158; animation: flow 4.6s linear infinite; }
+      .traceRev { stroke-dasharray: 10 158; animation: flowRev 4.6s linear infinite; }
+      @keyframes pulseGlow { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes flow { 0% { stroke-dashoffset: 168; } 100% { stroke-dashoffset: 0; } }
+      @keyframes flowRev { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 168; } }
     </style>
   </defs>
 
-  <!-- Base Papyrus Canvas -->
-  <rect width="900" height="200" rx="16" fill="url(#bgLight)" stroke="#d9ccb4" stroke-width="1.5"/>
+  <rect width="900" height="200" rx="16" fill="url(#bgCanvas)" stroke="#bfd3d4" stroke-width="1.5"/>
 
-  <!-- Subtle Horizon Pyramid Geometry -->
-  <polygon points="450,16 575,198 325,198" fill="url(#sandFade)"/>
-  <polygon points="195,95 290,198 100,198" fill="url(#sandFade)" opacity="0.65"/>
-  <polygon points="705,95 800,198 610,198" fill="url(#sandFade)" opacity="0.65"/>
+  <polygon points="450,16 575,198 325,198" fill="url(#pyrFade)" opacity="0.24"/>
+  <polygon points="195,95 290,198 100,198" fill="url(#pyrFade)" opacity="0.14"/>
+  <polygon points="705,95 800,198 610,198" fill="url(#pyrFade)" opacity="0.14"/>
+  <circle cx="450" cy="100" r="145" fill="url(#sunGlow)"/>
 
-  <!-- Subtle Grid Lines -->
-  <g stroke="#9e6d0e" stroke-opacity="0.08" stroke-width="1">
+  <g stroke="#0e7490" stroke-opacity="0.08" stroke-width="1">
     <line x1="0" y1="50" x2="900" y2="50"/>
     <line x1="0" y1="150" x2="900" y2="150"/>
     <line x1="130" y1="0" x2="130" y2="200"/>
     <line x1="770" y1="0" x2="770" y2="200"/>
   </g>
 
-  <!-- Left Circuit Wing -->
-  <g fill="none" stroke="#9e6d0e" stroke-width="1.2" stroke-opacity="0.38">
+  <!-- Left Circuit Wing (Project Accent Color) -->
+  <g fill="none" stroke="#0e7490" stroke-width="1.2" stroke-opacity="0.42">
     <path d="M 34 100 L 98 100 L 118 82 L 160 82"/>
     <path d="M 54 70 L 94 70 L 110 56 L 164 56"/>
     <path d="M 54 130 L 94 130 L 110 144 L 164 144"/>
   </g>
-  <g fill="none" stroke="#b88214" stroke-width="1.8" stroke-linecap="round">
+  <g fill="none" stroke="#059669" stroke-width="1.9" stroke-linecap="round">
     <path class="trace" d="M 34 100 L 98 100 L 118 82 L 160 82"/>
     <path class="traceRev" d="M 54 130 L 94 130 L 110 144 L 164 144"/>
   </g>
-  <circle class="pulse" cx="34" cy="100" r="3.2" fill="#9e6d0e"/>
-  <circle class="pulseDelay" cx="54" cy="70" r="2.6" fill="#b88214"/>
-  <circle class="pulse" cx="54" cy="130" r="2.6" fill="#b88214"/>
+  <circle class="pulse" cx="34" cy="100" r="3.4" fill="#0e7490"/>
+  <circle class="pulseDelay" cx="54" cy="70" r="2.7" fill="#059669"/>
+  <circle class="pulse" cx="54" cy="130" r="2.7" fill="#0e7490"/>
 
   <!-- Right Circuit Wing -->
-  <g fill="none" stroke="#9e6d0e" stroke-width="1.2" stroke-opacity="0.38">
+  <g fill="none" stroke="#0e7490" stroke-width="1.2" stroke-opacity="0.42">
     <path d="M 866 100 L 802 100 L 782 82 L 740 82"/>
     <path d="M 846 70 L 806 70 L 790 56 L 736 56"/>
     <path d="M 846 130 L 806 130 L 790 144 L 736 144"/>
   </g>
-  <g fill="none" stroke="#b88214" stroke-width="1.8" stroke-linecap="round">
+  <g fill="none" stroke="#059669" stroke-width="1.9" stroke-linecap="round">
     <path class="trace" d="M 866 100 L 802 100 L 782 82 L 740 82"/>
     <path class="traceRev" d="M 846 130 L 806 130 L 790 144 L 736 144"/>
   </g>
-  <circle class="pulseDelay" cx="866" cy="100" r="3.2" fill="#9e6d0e"/>
-  <circle class="pulse" cx="846" cy="70" r="2.6" fill="#b88214"/>
-  <circle class="pulseDelay" cx="846" cy="130" r="2.6" fill="#b88214"/>
+  <circle class="pulseDelay" cx="866" cy="100" r="3.4" fill="#0e7490"/>
+  <circle class="pulse" cx="846" cy="70" r="2.7" fill="#059669"/>
+  <circle class="pulseDelay" cx="846" cy="130" r="2.7" fill="#0e7490"/>
 
   <!-- Central Cyber-Cartouche Frame -->
-  <rect x="160" y="32" width="580" height="136" rx="68" fill="#fbf8f1" fill-opacity="0.94" stroke="url(#bronzeGrad)" stroke-width="2"/>
-  <rect x="168" y="40" width="564" height="120" rx="60" fill="none" stroke="#b88214" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4"/>
-  <line x1="748" y1="64" x2="748" y2="136" stroke="url(#bronzeGrad)" stroke-width="3" stroke-linecap="round"/>
-  <line x1="152" y1="64" x2="152" y2="136" stroke="url(#bronzeGrad)" stroke-width="3" stroke-linecap="round"/>
+  <rect x="160" y="32" width="580" height="136" rx="68" fill="#faf8f3" fill-opacity="0.95" stroke="url(#titleGrad)" stroke-width="2.1"/>
+  <rect x="168" y="40" width="564" height="120" rx="60" fill="none" stroke="#0e7490" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="748" y1="64" x2="748" y2="136" stroke="url(#titleGrad)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="152" y1="64" x2="152" y2="136" stroke="url(#titleGrad)" stroke-width="3" stroke-linecap="round"/>
 
-  <!-- Subtle Top & Bottom Diamond Ornaments -->
-  <polygon points="450,53 455,59 450,65 445,59" fill="#b88214"/>
-  <line x1="365" y1="59" x2="438" y2="59" stroke="#b88214" stroke-opacity="0.35" stroke-width="1"/>
-  <line x1="462" y1="59" x2="535" y2="59" stroke="#b88214" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Top & Bottom Diamond Ornaments -->
+  <polygon points="450,53 455,59 450,65 445,59" fill="#9e6d0e"/>
+  <line x1="365" y1="59" x2="438" y2="59" stroke="#9e6d0e" stroke-opacity="0.42" stroke-width="1"/>
+  <line x1="462" y1="59" x2="535" y2="59" stroke="#9e6d0e" stroke-opacity="0.42" stroke-width="1"/>
 
-  <polygon points="450,135 454,140 450,145 446,140" fill="#b88214" opacity="0.75"/>
-  <line x1="385" y1="140" x2="440" y2="140" stroke="#b88214" stroke-opacity="0.30" stroke-width="1"/>
-  <line x1="460" y1="140" x2="515" y2="140" stroke="#b88214" stroke-opacity="0.30" stroke-width="1"/>
+  <polygon points="450,135 454,140 450,145 446,140" fill="#059669" opacity="0.85"/>
+  <line x1="385" y1="140" x2="440" y2="140" stroke="#0e7490" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="460" y1="140" x2="515" y2="140" stroke="#0e7490" stroke-opacity="0.35" stroke-width="1"/>
 
-  <!-- Clean Project Title Only -->
   <text x="450" y="110" text-anchor="middle" class="title">ANKHVAULT</text>
 
   <!-- Corner Brackets -->
-  <g stroke="#b88214" stroke-opacity="0.6" stroke-width="1.5" fill="none">
+  <g stroke="#9e6d0e" stroke-opacity="0.65" stroke-width="1.5" fill="none">
     <path d="M 16 32 L 16 16 L 32 16"/>
     <path d="M 868 16 L 884 16 L 884 32"/>
     <path d="M 16 168 L 16 184 L 32 184"/>
