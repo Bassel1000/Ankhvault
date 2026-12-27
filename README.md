@@ -47,9 +47,9 @@
 <div align="center">
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ankhvault_logo_dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ankhvault_logo_light.svg" />
-    <img alt="Ankhvault Logo" src="./assets/ankhvault_logo_dark.svg" width="185" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ankhvault_logo_dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ankhvault_logo_light.svg?v=3" />
+    <img alt="Ankhvault Logo" src="./assets/ankhvault_logo_dark.svg?v=3" width="185" />
   </picture>
 </div>
 
@@ -137,9 +137,9 @@ npm run tauri:dev
 <div align="center">
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/duat_studio_logo_dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/duat_studio_logo_light.svg?v=2" />
-    <img alt="Duat Studio Logo" src="./assets/duat_studio_logo_dark.svg?v=2" width="270" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/duat_studio_logo_dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/duat_studio_logo_light.svg?v=3" />
+    <img alt="Duat Studio Logo" src="./assets/duat_studio_logo_dark.svg?v=3" width="270" />
   </picture>
   <br />
   <b>Duat Studio</b><br />
