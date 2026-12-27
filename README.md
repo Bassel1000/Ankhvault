@@ -1,6 +1,48 @@
 <div align="center">
 
-  <a href="https://github.com/Duat-Studio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
+  <img alt="ANKHVAULT — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+[![Rust](https://img.shields.io/badge/Rust-Tauri%202.0-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=rust)](https://tauri.app/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-React%20UI-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=typescript)](https://www.typescriptlang.org/)
+![Security](https://img.shields.io/badge/Security-Post--Quantum-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=letsencrypt)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bassel1000.github.io-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=google-chrome)](https://bassel1000.github.io/)
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg" />
+  <img alt="Post-quantum desktop gaming launcher and digital storefront built with Rust, Tauri 2.0, and React using ML-KEM-768 and ML-DSA-65." src="./.github/assets/plaque-dark.svg" width="100%" />
+</picture>
+
+<p>
+  <a href="#about-ankhvault"><b>I · About Ankhvault</b></a> ·
+  <a href="#studio-product-brand-ide"><b>II · Studio</b></a> ·
+  <a href="#key-features-enterprise-"><b>III · Key</b></a> ·
+  <a href="#build-running-instructio"><b>IV · Build</b></a> ·
+  <a href="#organization"><b>V · Organization</b></a> ·
+  <a href="#workspace-repositories"><b>VI · Workspace</b></a> ·
+  <a href="#license"><b>VII · License</b></a>
+</p>
+
+</div>
+
+<br />
+
+<a id="about-ankhvault"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-about-ankhvault-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-about-ankhvault-light.svg" />
+  <img alt="I · About Ankhvault" src="./.github/assets/sec-about-ankhvault-dark.svg" width="100%" />
+</picture>
+
+<a href="https://github.com/Duat-Studio">
     <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="340" />
   </a>
   <br /><br />
@@ -19,19 +61,20 @@
 
 </div>
 
----
-
-## 🏛️ About Ankhvault
-
 **Ankhvault** (by **Duat Studio**) is a state-of-the-art desktop gaming launcher, store, and game platform built with **Rust + Tauri 2.0** and **React Refined Neo-Egyptian Glassmorphism**. Designed with a mythic, quiet, guardian-of-the-vault aesthetic, Ankhvault combines ultra-modern obsidian-and-gold glassmorphism styling with high-performance GPU-accelerated graphics, a **Post-Quantum ML-KEM-768 + ML-DSA-65 encrypted & signed persistent database**, an **x402 Payment Protocol Gateway (Demo)** (supporting USDT and USDC simulated Web3 settlement), automated ZIP package extraction, and native game process management.
 
 <div align="center">
   <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="320" />
 </div>
 
----
+<br />
 
-## 🎨 Studio & Product Brand Identity
+<a id="studio-product-brand-ide"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-studio-product-brand-ide-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-studio-product-brand-ide-light.svg" />
+  <img alt="II · Studio & Product Brand Identity" src="./.github/assets/sec-studio-product-brand-ide-dark.svg" width="100%" />
+</picture>
 
 Ankhvault features a custom dual-palette design system tailored for modern high-DPI displays:
 
@@ -40,9 +83,14 @@ Ankhvault features a custom dual-palette design system tailored for modern high-
 | **Duat Studio** *(Company)* | **Antique Gold (`#C9A227`)** | Obsidian (`#0B0E11`), Night Indigo (`#1B1F3B`), Nile Teal (`#0E7C86`), Papyrus (`#F0E6D2`) | Mythic, ancient-futuristic, vault guardian |
 | **Ankhvault** *(Product)* | **Brushed Gold (`#E2B954`)** | Obsidian (`#06080D`), Scarab Teal (`#1AB2C0`), Emerald (`#10B981`), Sandstone (`#F4EFE4`) | Refined Neo-Egyptian Luxury, post-quantum vault, layered glassmorphism |
 
----
+<br />
 
-## 🌟 Key Features & Enterprise Security
+<a id="key-features-enterprise-"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-key-features-enterprise--dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-key-features-enterprise--light.svg" />
+  <img alt="III · Key Features & Enterprise Security" src="./.github/assets/sec-key-features-enterprise--dark.svg" width="100%" />
+</picture>
 
 - ⚡ **Rust + Tauri 2.0 Engine Performance**:
   - **Minimal Memory Overhead**: ~40–80 MB RAM footprint while games are running.
@@ -67,9 +115,14 @@ Ankhvault features a custom dual-palette design system tailored for modern high-
   - **Automated Package Extraction**: Downloads compressed game build archives over HTTPS/CDN directly into `%LOCALAPPDATA%/Ankhvault/Games/`.
   - **Native Process Execution**: Discovers executable binaries (`.exe`, `.bat`, `.sh`, `.appimage`) and boots game processes with isolated working directories.
 
----
+<br />
 
-## 🛠️ Build & Running Instructions
+<a id="build-running-instructio"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-build-running-instructio-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-build-running-instructio-light.svg" />
+  <img alt="IV · Build & Running Instructions" src="./.github/assets/sec-build-running-instructio-dark.svg" width="100%" />
+</picture>
 
 ### Requirements
 - **Rust toolchain** (1.75+)
@@ -82,9 +135,14 @@ Run the Tauri 2.0 app with hot reloading:
 npm run tauri:dev
 ```
 
----
+<br />
 
-## 🏢 Organization
+<a id="organization"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-organization-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-organization-light.svg" />
+  <img alt="V · Organization" src="./.github/assets/sec-organization-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
   <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="260" />
@@ -93,9 +151,14 @@ npm run tauri:dev
   <i>Building next-generation gaming experiences and secure client software.</i>
 </div>
 
----
+<br />
 
-## 📁 Workspace & Repositories
+<a id="workspace-repositories"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-workspace-repositories-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-workspace-repositories-light.svg" />
+  <img alt="VI · Workspace & Repositories" src="./.github/assets/sec-workspace-repositories-dark.svg" width="100%" />
+</picture>
 
 | Repository / Directory | Purpose | Remote URL |
 | :--- | :--- | :--- |
@@ -104,7 +167,27 @@ npm run tauri:dev
 
 For detailed workspace mapping, see [REPOSITORY_MAP.md](REPOSITORY_MAP.md).
 
----
+<br />
 
-## 📜 License
+<a id="license"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-license-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-license-light.svg" />
+  <img alt="VII · License" src="./.github/assets/sec-license-dark.svg" width="100%" />
+</picture>
+
 Distributed under the **MIT License**. See `LICENSE` for details.
+
+<br />
+
+<div align="center">
+
+<a href="https://bassel1000.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg" />
+    <img alt="Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
+
+</div>

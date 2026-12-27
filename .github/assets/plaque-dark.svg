@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="900" height="76" role="img" aria-label="Post-quantum desktop gaming launcher and digital storefront built with Rust, Tauri 2.0, and React using ML-KEM-768 and ML-DSA-65.">
+  <defs>
+    <linearGradient id="plaqueBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </linearGradient>
+    <linearGradient id="plaqueEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8c671d" stop-opacity="0.25"/><stop offset="50%" stop-color="#f7df9c" stop-opacity="0.95"/><stop offset="100%" stop-color="#8c671d" stop-opacity="0.25"/>
+    </linearGradient>
+    <style>
+      .copy { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 13.5px; letter-spacing: 0.4px; fill: #e7e5e4; }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
+      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
+      .glint { stroke-dasharray: 28 760; animation: glide 5.5s linear infinite; }
+      .glintRev { stroke-dasharray: 28 760; animation: glideRev 5.5s linear infinite; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes glide {
+        0% { stroke-dashoffset: 788; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes glideRev {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 788; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer & Inner Designed Border -->
+  <rect x="2" y="2" width="896" height="72" rx="12" fill="url(#plaqueBg)" stroke="#3a2f1d" stroke-width="1.2"/>
+  <rect x="10" y="9" width="880" height="58" rx="8" fill="none" stroke="#d4a843" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="60" y1="2" x2="840" y2="2" stroke="url(#plaqueEdge)" stroke-width="1.5"/>
+  <line x1="60" y1="74" x2="840" y2="74" stroke="url(#plaqueEdge)" stroke-width="1.5"/>
+  <line class="glint" x1="60" y1="2" x2="840" y2="2" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="glintRev" x1="60" y1="74" x2="840" y2="74" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Left & Right Cartouche Corner Brackets -->
+  <g stroke="#d4a843" stroke-width="1.6" fill="none" opacity="0.85">
+    <path d="M 18 22 L 18 12 L 28 12"/>
+    <path d="M 872 12 L 882 12 L 882 22"/>
+    <path d="M 18 54 L 18 64 L 28 64"/>
+    <path d="M 872 64 L 882 64 L 882 54"/>
+  </g>
+
+  <!-- Pulsing Flanking Diamonds -->
+  <polygon class="pulse" points="34,34 38,38 34,42 30,38" fill="#f7df9c"/>
+  <polygon class="pulseDelay" points="866,34 870,38 866,42 862,38" fill="#f7df9c"/>
+
+  <!-- Inscription Text -->
+  <text x="450" y="31" text-anchor="middle" class="copy">Post-quantum desktop gaming launcher and digital storefront built with Rust, Tauri</text>
+  <text x="450" y="51" text-anchor="middle" class="copy">2.0, and React using ML-KEM-768 and ML-DSA-65.</text>
+</svg>

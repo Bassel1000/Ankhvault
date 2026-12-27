@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="ANKHVAULT — Neo-Pharaonic Cyber-Cartouche">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080c"/>
+      <stop offset="50%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e7624"/>
+      <stop offset="30%" stop-color="#e5be62"/>
+      <stop offset="50%" stop-color="#f7df9c"/>
+      <stop offset="70%" stop-color="#d4a843"/>
+      <stop offset="100%" stop-color="#8c671d"/>
+    </linearGradient>
+    <linearGradient id="goldFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d4a843" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#d4a843" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 34px; letter-spacing: 7.0px; fill: url(#goldGrad); }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
+      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
+      .trace { stroke-dasharray: 8 160; animation: flow 5s linear infinite; }
+      .traceRev { stroke-dasharray: 8 160; animation: flowRev 5s linear infinite; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 168; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes flowRev {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 168; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect width="900" height="200" rx="16" fill="url(#bgDark)" stroke="#3a2f1d" stroke-width="1.5"/>
+
+  <!-- Subtle Horizon Pyramid Geometry -->
+  <polygon points="450,16 575,198 325,198" fill="url(#goldFade)" opacity="0.22"/>
+  <polygon points="195,95 290,198 100,198" fill="url(#goldFade)" opacity="0.13"/>
+  <polygon points="705,95 800,198 610,198" fill="url(#goldFade)" opacity="0.13"/>
+  <circle cx="450" cy="100" r="140" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#d4a843" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="50" x2="900" y2="50"/>
+    <line x1="0" y1="150" x2="900" y2="150"/>
+    <line x1="130" y1="0" x2="130" y2="200"/>
+    <line x1="770" y1="0" x2="770" y2="200"/>
+  </g>
+
+  <!-- Left Circuit Wing -->
+  <g fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.35">
+    <path d="M 34 100 L 98 100 L 118 82 L 160 82"/>
+    <path d="M 54 70 L 94 70 L 110 56 L 164 56"/>
+    <path d="M 54 130 L 94 130 L 110 144 L 164 144"/>
+  </g>
+  <g fill="none" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round">
+    <path class="trace" d="M 34 100 L 98 100 L 118 82 L 160 82"/>
+    <path class="traceRev" d="M 54 130 L 94 130 L 110 144 L 164 144"/>
+  </g>
+  <circle class="pulse" cx="34" cy="100" r="3.2" fill="#f7df9c"/>
+  <circle class="pulseDelay" cx="54" cy="70" r="2.6" fill="#d4a843"/>
+  <circle class="pulse" cx="54" cy="130" r="2.6" fill="#d4a843"/>
+
+  <!-- Right Circuit Wing -->
+  <g fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.35">
+    <path d="M 866 100 L 802 100 L 782 82 L 740 82"/>
+    <path d="M 846 70 L 806 70 L 790 56 L 736 56"/>
+    <path d="M 846 130 L 806 130 L 790 144 L 736 144"/>
+  </g>
+  <g fill="none" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round">
+    <path class="trace" d="M 866 100 L 802 100 L 782 82 L 740 82"/>
+    <path class="traceRev" d="M 846 130 L 806 130 L 790 144 L 736 144"/>
+  </g>
+  <circle class="pulseDelay" cx="866" cy="100" r="3.2" fill="#f7df9c"/>
+  <circle class="pulse" cx="846" cy="70" r="2.6" fill="#d4a843"/>
+  <circle class="pulseDelay" cx="846" cy="130" r="2.6" fill="#d4a843"/>
+
+  <!-- Central Cyber-Cartouche Frame -->
+  <rect x="160" y="32" width="580" height="136" rx="68" fill="#090b10" fill-opacity="0.90" stroke="url(#goldGrad)" stroke-width="2"/>
+  <rect x="168" y="40" width="564" height="120" rx="60" fill="none" stroke="#d4a843" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="748" y1="64" x2="748" y2="136" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="152" y1="64" x2="152" y2="136" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Subtle Top & Bottom Diamond Ornaments -->
+  <polygon points="450,53 455,59 450,65 445,59" fill="#d4a843"/>
+  <line x1="365" y1="59" x2="438" y2="59" stroke="#d4a843" stroke-opacity="0.38" stroke-width="1"/>
+  <line x1="462" y1="59" x2="535" y2="59" stroke="#d4a843" stroke-opacity="0.38" stroke-width="1"/>
+
+  <polygon points="450,135 454,140 450,145 446,140" fill="#d4a843" opacity="0.75"/>
+  <line x1="385" y1="140" x2="440" y2="140" stroke="#d4a843" stroke-opacity="0.30" stroke-width="1"/>
+  <line x1="460" y1="140" x2="515" y2="140" stroke="#d4a843" stroke-opacity="0.30" stroke-width="1"/>
+
+  <!-- Clean Project Title Only -->
+  <text x="450" y="110" text-anchor="middle" class="title">ANKHVAULT</text>
+
+  <!-- Corner Brackets -->
+  <g stroke="#d4a843" stroke-opacity="0.6" stroke-width="1.5" fill="none">
+    <path d="M 16 32 L 16 16 L 32 16"/>
+    <path d="M 868 16 L 884 16 L 884 32"/>
+    <path d="M 16 168 L 16 184 L 32 184"/>
+    <path d="M 868 184 L 884 184 L 884 168"/>
+  </g>
+</svg>
