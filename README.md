@@ -46,16 +46,16 @@
 
 <div align="center">
   <br />
-  <img src="assets/Ankhvault%20Logo.png" alt="Ankhvault Logo" width="160" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ankhvault_logo_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ankhvault_logo_light.svg" />
+    <img alt="Ankhvault Logo" src="./assets/ankhvault_logo_dark.svg" width="185" />
+  </picture>
 </div>
 
 <br />
 
 **Ankhvault** *(a flagship concept by **Duat Studio**)* is a next-generation desktop gaming launcher, store, and game platform built with **Rust + Tauri 2.0** and **React Refined Neo-Egyptian Glassmorphism**. Designed with a mythic, quiet, guardian-of-the-vault aesthetic, Ankhvault combines ultra-modern obsidian-and-gold glassmorphism styling with high-performance GPU-accelerated graphics, a **Post-Quantum ML-KEM-768 + ML-DSA-65 encrypted & signed persistent database**, an **x402 Payment Protocol Gateway (Demo)** (supporting USDT and USDC simulated Web3 settlement), automated ZIP package extraction, and native game process management.
-
-<div align="center">
-  <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="320" />
-</div>
 
 <br />
 
@@ -135,8 +135,13 @@ npm run tauri:dev
 </picture>
 
 <div align="center">
-  <img src="assets/Duat%20Studio%20Logo_Compressed.png" alt="Duat Studio Logo" width="260" />
-  <br /><br />
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/duat_studio_logo_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/duat_studio_logo_light.svg" />
+    <img alt="Duat Studio Logo" src="./assets/duat_studio_logo_dark.svg" width="270" />
+  </picture>
+  <br />
   <b>Duat Studio</b><br />
   <i>Building next-generation gaming experiences and secure client software.</i>
 </div>
