@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Pharaonic Horizon Motion Footer — Crafted in Egypt · bassel1000.github.io">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Pharaonic Horizon Motion Footer — CRAFTED IN EGYPT">
   <defs>
     <linearGradient id="horizonLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf8f1"/>
@@ -83,7 +83,7 @@
   <line x1="60" y1="72" x2="840" y2="72" stroke="url(#bronzeHorizon)" stroke-width="1.2"/>
 
   <!-- Clean Caption -->
-  <text x="450" y="93" text-anchor="middle" class="foot">CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO</text>
+  <text x="450" y="93" text-anchor="middle" class="foot">CRAFTED IN EGYPT</text>
 
   <!-- Corner Brackets -->
   <g stroke="#b88214" stroke-opacity="0.55" stroke-width="1.4" fill="none">

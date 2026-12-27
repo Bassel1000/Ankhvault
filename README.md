@@ -11,8 +11,6 @@
 [![Rust](https://img.shields.io/badge/Rust-Tauri%202.0-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=rust)](https://tauri.app/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-React%20UI-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=typescript)](https://www.typescriptlang.org/)
 ![Security](https://img.shields.io/badge/Security-Post--Quantum-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=letsencrypt)
-[![Portfolio](https://img.shields.io/badge/Portfolio-bassel1000.github.io-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=google-chrome)](https://bassel1000.github.io/)
-
 <br />
 
 <picture>
@@ -182,12 +180,10 @@ Distributed under the **MIT License**. See `LICENSE` for details.
 
 <div align="center">
 
-<a href="https://bassel1000.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg" />
-    <img alt="Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg" width="100%" />
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=4" />
+    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=4" width="100%" />
   </picture>
-</a>
 
 </div>
